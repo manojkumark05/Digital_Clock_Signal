@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/internship/digital_clock_signal/digital_clock_signal.srcs/sources_1/new/digital_clock.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_clock
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/internship/digital_clock_signal/digital_clock_signal.srcs/sim_1/new/tb_digital_clock.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_digital_clock

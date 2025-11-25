@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Mon Nov 17 15:34:17 2025
+# Process ID: 6988
+# Current directory: D:/internship/digital_clock_signal/digital_clock_signal.runs/impl_1
+# Command line: vivado.exe -log digital_clock.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source digital_clock.tcl -notrace
+# Log file: D:/internship/digital_clock_signal/digital_clock_signal.runs/impl_1/digital_clock.vdi
+# Journal file: D:/internship/digital_clock_signal/digital_clock_signal.runs/impl_1\vivado.jou
+# Running On: DESKTP-VLSI1, OS: Windows, CPU Frequency: 2904 MHz, CPU Physical cores: 4, Host memory: 17085 MB
+#-----------------------------------------------------------
+source digital_clock.tcl -notrace
